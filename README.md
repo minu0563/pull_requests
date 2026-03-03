@@ -20,4 +20,4 @@ git연결
 
 - git fetch origin main
 - git add app
--git pull origin main
+- git pull origin main
